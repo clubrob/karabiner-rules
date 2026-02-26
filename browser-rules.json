@@ -125,7 +125,8 @@
 						{
 							"bundle_identifiers": [
 								"^com.google.Chrome",
-								"^com.kagi.kagimacOS"
+								"^com.kagi.kagimacOS",
+								"^com.vivaldi.Vivaldi"
 							],
 							"type": "frontmost_application_if"
 						}
@@ -171,7 +172,8 @@
 								"^org.mozilla.firefoxdeveloperedition",
 								"^com.apple.Safari",
 								"^com.google.Chrome",
-								"^com.kagi.kagimacOS"
+								"^com.kagi.kagimacOS",
+								"^com.vivaldi.Vivaldi"
 							],
 							"type": "frontmost_application_if"
 						}
